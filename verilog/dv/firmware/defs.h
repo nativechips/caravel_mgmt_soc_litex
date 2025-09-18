@@ -21,8 +21,8 @@
 #include <stdint.h>
 #include <stdbool.h>
 
-#include <csr.h>
-#include <caravel.h>
+#include "csr.h"
+#include "caravel.h"
 
 // a pointer to this is a null pointer, but the compiler does not
 // know that because "sram" is a linker symbol from sections.lds.

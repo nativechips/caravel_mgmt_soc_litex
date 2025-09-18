@@ -15,6 +15,12 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
+/* 
+ * Modified by Youssef Kandil at nativechips.ai
+ */
+
+#include "defs.h"
+
 void putchar(char c)
 {
 	if (c == '\n')

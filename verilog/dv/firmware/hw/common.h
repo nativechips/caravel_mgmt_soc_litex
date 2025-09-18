@@ -1,9 +1,13 @@
+/*
+ * Modified by Youssef Kandil at nativechips.ai
+ */
+
 #ifndef __HW_COMMON_H
 #define __HW_COMMON_H
 
 #include <stdint.h>
 //#include <system.h>
-#include <system.h>
+#include "system.h"
 
 /* To overwrite CSR subregister accessors, define extern, non-inlined versions
  * of csr_[read|write]_simple(), and define CSR_ACCESSORS_DEFINED.
@@ -20,7 +24,7 @@
  * endianness), with the least significant slice at the lowest aligned
  * (base) address. */
 
-#include <soc.h>
+#include "soc.h"
 #if !defined(CONFIG_CSR_DATA_WIDTH)
 #error CSR_DATA_WIDTH MUST be set before including this file!
 #endif

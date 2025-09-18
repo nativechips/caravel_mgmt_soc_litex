@@ -1,3 +1,7 @@
+/*
+ * Modified by Youssef Kandil at nativechips.ai
+ */
+
 #ifndef __IRQ_H
 #define __IRQ_H
 
@@ -5,9 +9,9 @@
 extern "C" {
 #endif
 
-#include <system.h>
-#include <generated/csr.h>
-#include <generated/soc.h>
+#include "system.h"
+#include "csr.h"
+#include "soc.h"
 
 // PicoRV32 has a very limited interrupt support, implemented via custom
 // instructions. It also doesn't have a global interrupt enable/disable, so

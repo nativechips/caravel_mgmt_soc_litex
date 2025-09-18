@@ -1,9 +1,9 @@
 #ifndef __SYSTEM_H
 #define __SYSTEM_H
 
-#include <csr-defs.h>
+#include "csr-defs.h"
 
-#include <soc.h>
+#include "soc.h"
 
 #ifdef __cplusplus
 extern "C" {

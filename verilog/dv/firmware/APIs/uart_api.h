@@ -1,8 +1,16 @@
 /**
  \file
 */
+/*
+ * Modified by Youssef Kandil at nativechips.ai
+ */
+
 #ifndef UART_API_C_HEADER_FILE
 #define UART_API_C_HEADER_FILE
+
+#include <stdbool.h>
+#include "defs.h"
+#include "uart.h"
 
 // UART 
 /**

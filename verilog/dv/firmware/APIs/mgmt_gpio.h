@@ -1,8 +1,16 @@
 /**
  \file
 */
+/*
+ * Modified by Youssef Kandil at nativechips.ai
+ */
+
 #ifndef MGMT_GPIO_C_HEADER_FILE
 #define MGMT_GPIO_C_HEADER_FILE
+
+#include <stdbool.h>  // for 'bool' type
+#include "defs.h"     // for reg_gpio_* registers
+#include "firmware_apis.h"  // for dummyDelay() function
 
 // management GPIO  
 /**
