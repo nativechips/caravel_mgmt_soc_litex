@@ -1,8 +1,15 @@
 /**
  \file
 */
+/*
+ * Modified by Youssef Kandil at nativechips.ai
+ */
+
 #ifndef USER_ADDR_SPACE_C_HEADER_FILE
 #define USER_ADDR_SPACE_C_HEADER_FILE
+
+#include <stdbool.h>  // for 'bool' type
+#include "defs.h"     // for reg_wb_enable and USER_SPACE_ADDR
 
 inline void USER_writeWord(volatile int data,int offset) __attribute__((always_inline));
 inline volatile int USER_readWord(int offset) __attribute__((always_inline));

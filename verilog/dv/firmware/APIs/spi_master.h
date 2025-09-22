@@ -1,8 +1,15 @@
 /**
  \file
 */
+/*
+ * Modified by Youssef Kandil at nativechips.ai
+ */
+
 #ifndef SPI_MASTER_C_HEADER_FILE
 #define SPI_MASTER_C_HEADER_FILE
+
+#include <stdbool.h>  // for 'bool' type
+#include "defs.h"     // for reg_spimaster_* and reg_spi_enable
 
 #ifndef DOXYGEN_SHOULD_SKIP_THIS
 void spi_start(){reg_spimaster_control = reg_spimaster_control | 0x1;}

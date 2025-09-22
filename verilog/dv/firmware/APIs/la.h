@@ -1,8 +1,14 @@
 /**
  \file
 */
+/*
+ * Modified by Youssef Kandil at nativechips.ai
+ */
+
 #ifndef LA_C_HEADER_FILE
 #define LA_C_HEADER_FILE
+
+#include "defs.h"  // for reg_la* registers and LA_SIZE
 /*! \enum la_reg_number
  * Logic analyzers registers
  <table>

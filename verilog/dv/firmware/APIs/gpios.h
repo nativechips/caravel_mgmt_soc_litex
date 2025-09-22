@@ -1,8 +1,14 @@
 /**
  \file
 */
+/*
+ * Modified by Youssef Kandil at nativechips.ai
+ */
+
 #ifndef GPIO_C_HEADER_FILE
 #define GPIO_C_HEADER_FILE
+
+#include "caravel.h"  // for reg_mprj_* and gpio_mode enum
 /**
  * Configure all GPIOs with the config
  *  

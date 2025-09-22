@@ -2,8 +2,17 @@
 /**
  \file
 */
+/*
+ * Modified by Youssef Kandil at nativechips.ai
+ */
+
 #ifndef IRQ_API_C_HEADER_FILE
 #define IRQ_API_C_HEADER_FILE
+
+#include <stdbool.h>  // for 'bool' type
+#include "defs.h"     // for reg_user*_irq_en, reg_timer0_irq_en, reg_uart_*, etc
+#include "irq_vex.h"  // for irq_setmask, irq_setie, irq_getmask
+#include "soc.h"      // for *_INTERRUPT constants
 // IRQ 
 #ifndef DOXYGEN_SHOULD_SKIP_THIS
 extern unsigned int flag;

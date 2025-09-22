@@ -5,9 +5,9 @@
 extern "C" {
 #endif
 
-#include <system.h>
-#include <csr.h>
-#include <soc.h>
+#include "system.h"
+#include "csr.h"
+#include "soc.h"
 
 static inline unsigned int irq_getie(void)
 {

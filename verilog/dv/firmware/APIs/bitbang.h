@@ -1,6 +1,13 @@
 
+/*
+ * Modified by Youssef Kandil at nativechips.ai
+ */
+
 #ifndef BITBANG_C_HEADER_FILE
 #define BITBANG_C_HEADER_FILE
+
+#include "caravel.h"
+#include "defs.h"
 /*
 reg_mprj_xfer contain 
 bit 0 : busy 

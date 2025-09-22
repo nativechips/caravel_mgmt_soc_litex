@@ -1,22 +1,28 @@
 /**
  \file
 */
+/*
+ * Modified by Youssef Kandil at nativechips.ai
+ */
+
 #ifndef FIRMWARE_APIS_C_HEADER_FILE
 #define FIRMWARE_APIS_C_HEADER_FILE
 
-#include <defs.h>
-#include <stub.c>
-#include <uart.h>
-#include <irq_vex.h>
+#include <stdbool.h>
+#include "defs.h"
+// Don't include .c files - causes compilation issues
+// #include "stub.c"
+#include "uart.h"
+#include "irq_vex.h"
 
-#include <gpios.h>
-#include <timer0.h>
-#include <mgmt_gpio.h>
-#include <la.h>
-#include <uart_api.h>
-#include <irq_api.h>
-#include <spi_master.h>
-#include <user_space.h>
+#include "gpios.h"
+#include "timer0.h"
+#include "mgmt_gpio.h"
+#include "la.h"
+#include "uart_api.h"
+#include "irq_api.h"
+#include "spi_master.h"
+#include "user_space.h"
 
 #ifndef DOXYGEN_SHOULD_SKIP_THIS
 void enable_debug(){

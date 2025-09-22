@@ -1,8 +1,15 @@
 /**
  \file
 */
+/*
+ * Modified by Youssef Kandil at nativechips.ai
+ */
+
 #ifndef TIMER0_C_HEADER_FILE
 #define TIMER0_C_HEADER_FILE
+
+#include <stdbool.h>  // for 'bool' type
+#include "defs.h"     // for reg_timer0_* registers
 
 // timer 
 /**

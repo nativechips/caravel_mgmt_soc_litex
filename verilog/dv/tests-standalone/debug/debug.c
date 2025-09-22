@@ -20,7 +20,7 @@
 #include <irq_vex.h>
 
 #include <defs.h>
-#include <stub.c>
+//#include <stub.c>
 
 // --------------------------------------------------------
 
